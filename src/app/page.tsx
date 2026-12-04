@@ -84,12 +84,6 @@ export default function Home() {
           </div>
         </details>
 
-        <a
-          href="#contact"
-          className="mr-12 rounded-lg border border-[#C77B35]/60 px-3 py-2 text-xs transition hover:bg-[#C77B35] hover:text-[#100D0B] sm:px-5 sm:py-3 sm:text-sm"
-        >
-          Let's Talk ↗
-        </a>
       </nav>
 
       {/* HERO */}
