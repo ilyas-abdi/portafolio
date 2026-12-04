@@ -291,14 +291,50 @@ export default function Home() {
       </section>
 
       {/* FOOTER */}
-      <footer className="footer-glow relative flex flex-col items-center justify-between gap-5 border-t border-[#C77B35]/30 bg-[#100D0B] px-[7%] py-9 text-center text-xs text-[#A99A8A] shadow-[0_-12px_50px_#C77B3510] md:flex-row">
-        <a href="#home" className="relative z-10 text-2xl font-black text-[#F1E9DF]">
-          ILYAS<span className="text-[#C77B35]">.</span>
-        </a>
+      <footer className="footer-glow relative overflow-hidden border-t border-[#C77B35]/30 bg-[#100D0B] px-5 py-12 text-[#A99A8A] shadow-[0_-12px_50px_#C77B3510] sm:px-8 sm:py-14 lg:px-[7%]">
+        <div className="relative z-10 mx-auto w-full max-w-7xl">
+          <div className="grid gap-10 border-b border-[#C77B35]/20 pb-10 sm:grid-cols-2 lg:grid-cols-[1.25fr_0.8fr_1fr] lg:gap-16">
+            <div>
+              <a href="#home" className="text-3xl font-black tracking-tight text-[#F1E9DF]">
+                ILYAS<span className="text-[#C77B35]">.</span>
+              </a>
+              <p className="mt-4 max-w-sm text-sm leading-7">
+                Full Stack Developer building modern web experiences and useful digital products.
+              </p>
+              <span className="mt-5 inline-flex items-center gap-2 rounded-full border border-[#C77B35]/25 px-3 py-2 text-[10px] tracking-[1.5px] text-[#D6C2A9]">
+                <span className="h-1.5 w-1.5 rounded-full bg-[#C77B35] shadow-[0_0_8px_#C77B35]" />
+                BASED IN SOMALIA
+              </span>
+            </div>
 
-        <p className="relative z-10">Designed & built by Ilyas Abdi Ahmed.</p>
+            <div>
+              <h2 className="text-xs font-semibold tracking-[2px] text-[#F1E9DF]">EXPLORE</h2>
+              <nav aria-label="Footer navigation" className="mt-4 grid grid-cols-2 gap-x-4 gap-y-3 text-sm">
+                <a href="#home" className="transition hover:text-[#E6A15C]">Home</a>
+                <a href="#about" className="transition hover:text-[#E6A15C]">About</a>
+                <a href="#skills" className="transition hover:text-[#E6A15C]">Skills</a>
+                <a href="#projects" className="transition hover:text-[#E6A15C]">Projects</a>
+                <a href="#contact" className="transition hover:text-[#E6A15C]">Contact</a>
+              </nav>
+            </div>
 
-        <span>© 2026 ALL RIGHTS RESERVED</span>
+            <div>
+              <h2 className="text-xs font-semibold tracking-[2px] text-[#F1E9DF]">GET IN TOUCH</h2>
+              <div className="mt-4 grid gap-3 text-sm">
+                <a href="mailto:ilyaascabdi2015@gmail.com" className="break-all transition hover:text-[#E6A15C]">ilyaascabdi2015@gmail.com</a>
+                <a href="https://wa.me/252612334788" target="_blank" rel="noreferrer" className="transition hover:text-[#E6A15C]">WhatsApp <span className="text-[#C77B35]">&#8599;</span></a>
+                <a href="https://github.com/ilyas-abdi/portafolio" target="_blank" rel="noreferrer" className="transition hover:text-[#E6A15C]">GitHub <span className="text-[#C77B35]">&#8599;</span></a>
+              </div>
+            </div>
+          </div>
+
+          <div className="flex flex-col gap-4 pt-6 text-xs sm:flex-row sm:items-center sm:justify-between">
+            <p>&#169; 2026 Ilyas Abdi Ahmed. All rights reserved.</p>
+            <a href="#home" className="inline-flex items-center gap-2 text-[#D6C2A9] transition hover:text-[#E6A15C]">
+              Back to top <span aria-hidden="true" className="text-[#C77B35]">&#8593;</span>
+            </a>
+          </div>
+        </div>
       </footer>
 
       <FloatingWhatsApp />
