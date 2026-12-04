@@ -125,6 +125,20 @@ button {
   }
 }
 
+@media (max-width: 639px) {
+  .theme-cord-sway {
+    height: 150px;
+  }
+
+  .theme-cord-rope {
+    height: 126px;
+  }
+
+  .theme-cord-sway [role="switch"] {
+    top: 118px;
+  }
+}
+
 html[data-theme="light"] {
   color-scheme: light;
   background: #F6F2EB;

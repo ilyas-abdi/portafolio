@@ -54,12 +54,12 @@ export default function Home() {
     <main className="min-h-screen overflow-hidden bg-[#100D0B] text-[#F1E9DF]">
 
       {/* NAVBAR */}
-      <nav className="sticky top-0 z-50 flex h-20 items-center justify-between border-b border-[#C77B35]/15 bg-[#100D0B]/95 px-[7%] backdrop-blur-xl">
+      <nav className="sticky top-0 z-50 flex h-20 items-center justify-between border-b border-[#C77B35]/15 bg-[#100D0B]/95 px-4 backdrop-blur-xl sm:px-[7%]">
         <a href="#home" className="text-2xl font-black tracking-tight">
           ILYAS<span className="text-[#C77B35]">.</span>
         </a>
 
-        <div className="hidden items-center gap-8 text-sm text-[#B9A794] md:flex">
+        <div className="hidden items-center gap-5 text-sm text-[#B9A794] lg:gap-8 md:flex">
           <a href="#home" className="transition hover:text-[#E6A15C]">Home</a>
           <a href="#about" className="transition hover:text-[#E6A15C]">About</a>
           <a href="#skills" className="transition hover:text-[#E6A15C]">Skills</a>
@@ -69,9 +69,24 @@ export default function Home() {
 
         <ThemeToggle />
 
+        <details className="relative md:hidden">
+          <summary className="flex h-10 w-10 cursor-pointer list-none items-center justify-center rounded-lg border border-[#C77B35]/40 text-[#E6A15C] [&::-webkit-details-marker]:hidden" aria-label="Open navigation menu">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" className="h-5 w-5" stroke="currentColor" strokeWidth="2">
+              <path strokeLinecap="round" d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </summary>
+          <div className="absolute right-0 top-full z-[80] mt-3 grid min-w-44 gap-1 rounded-xl border border-[#C77B35]/30 bg-[#17110D] p-2 text-sm text-[#B9A794] shadow-xl">
+            <a href="#home" className="rounded-lg px-3 py-2 hover:bg-[#261B13] hover:text-[#E6A15C]">Home</a>
+            <a href="#about" className="rounded-lg px-3 py-2 hover:bg-[#261B13] hover:text-[#E6A15C]">About</a>
+            <a href="#skills" className="rounded-lg px-3 py-2 hover:bg-[#261B13] hover:text-[#E6A15C]">Skills</a>
+            <a href="#projects" className="rounded-lg px-3 py-2 hover:bg-[#261B13] hover:text-[#E6A15C]">Projects</a>
+            <a href="#contact" className="rounded-lg px-3 py-2 hover:bg-[#261B13] hover:text-[#E6A15C]">Contact</a>
+          </div>
+        </details>
+
         <a
           href="#contact"
-          className="rounded-lg border border-[#C77B35]/60 px-5 py-3 text-sm transition hover:bg-[#C77B35] hover:text-[#100D0B]"
+          className="mr-12 rounded-lg border border-[#C77B35]/60 px-3 py-2 text-xs transition hover:bg-[#C77B35] hover:text-[#100D0B] sm:px-5 sm:py-3 sm:text-sm"
         >
           Let's Talk ↗
         </a>
@@ -80,7 +95,7 @@ export default function Home() {
       {/* HERO */}
       <section
         id="home"
-        className="relative grid min-h-[calc(100svh-5rem)] items-center gap-4 overflow-hidden bg-[radial-gradient(ellipse_at_75%_45%,#8C451B30,transparent_50%)] px-[7%] py-6 sm:gap-6 sm:py-8 lg:grid-cols-2 lg:gap-8 lg:py-10"
+        className="relative grid min-h-[calc(100svh-5rem)] items-center gap-2 overflow-hidden bg-[radial-gradient(ellipse_at_75%_45%,#8C451B30,transparent_50%)] px-5 py-8 sm:gap-6 sm:px-8 sm:py-10 lg:grid-cols-2 lg:gap-8 lg:px-[7%] lg:py-10"
       >
         <div
           aria-hidden="true"
@@ -88,7 +103,7 @@ export default function Home() {
         />
 
         <div className="relative z-10">
-          <div className="mb-9 inline-flex items-center gap-3 rounded-full border border-[#C77B35]/40 px-4 py-3 text-[10px] tracking-[2px] text-[#D6C2A9]">
+          <div className="mb-7 inline-flex max-w-full items-center gap-2 rounded-full border border-[#C77B35]/40 px-3 py-2.5 text-[9px] tracking-[1.5px] text-[#D6C2A9] sm:mb-9 sm:gap-3 sm:px-4 sm:py-3 sm:text-[10px] sm:tracking-[2px]">
             <span className="h-2 w-2 rounded-full bg-[#C77B35] shadow-[0_0_12px_#C77B35]" />
             AVAILABLE FOR OPPORTUNITIES
           </div>
@@ -97,39 +112,39 @@ export default function Home() {
             HELLO, I'M
           </p>
 
-          <h1 className="text-5xl font-extrabold leading-[1.02] tracking-[-2px] sm:text-6xl lg:text-[68px]">
+          <h1 className="text-[clamp(2.75rem,10vw,4rem)] font-extrabold leading-[1.02] tracking-[-2px] lg:text-[68px]">
             Ilyas Abdi
             <br />
             <span className="text-[#C77B35]">Ahmed.</span>
           </h1>
 
-          <h2 className="mt-7 text-2xl font-medium text-[#D6C2A9] sm:text-3xl">
+          <h2 className="mt-5 text-xl font-medium text-[#D6C2A9] sm:mt-7 sm:text-3xl">
             Full Stack Developer
           </h2>
 
-          <p className="mt-6 max-w-lg text-sm leading-8 text-[#B9A794]">
+          <p className="mt-4 max-w-lg text-sm leading-7 text-[#B9A794] sm:mt-6 sm:leading-8">
             I build modern web applications and digital
             experiences with clean code, creative ideas,
             and powerful technologies.
           </p>
 
-          <div className="mt-9 flex flex-wrap gap-4">
+          <div className="mt-7 flex flex-wrap gap-3 sm:mt-9 sm:gap-4">
             <a
               href="#projects"
-              className="rounded-lg bg-[#C77B35] px-6 py-4 text-sm font-bold text-[#100D0B] shadow-[0_0_25px_#C77B3530] transition hover:-translate-y-1 hover:bg-[#E6A15C]"
+              className="rounded-lg bg-[#C77B35] px-4 py-3 text-xs font-bold text-[#100D0B] shadow-[0_0_25px_#C77B3530] transition hover:-translate-y-1 hover:bg-[#E6A15C] sm:px-6 sm:py-4 sm:text-sm"
             >
               Explore My Work ↗
             </a>
 
             <a
               href="#contact"
-              className="rounded-lg border border-[#C77B35]/50 px-6 py-4 text-sm transition hover:bg-[#C77B35]/10"
+              className="rounded-lg border border-[#C77B35]/50 px-4 py-3 text-xs transition hover:bg-[#C77B35]/10 sm:px-6 sm:py-4 sm:text-sm"
             >
               Contact Me
             </a>
           </div>
 
-          <div className="mt-16 flex flex-wrap items-center gap-4 text-[9px] tracking-[2px] text-[#A99A8A]">
+          <div className="mt-10 flex flex-wrap items-center gap-3 text-[8px] tracking-[1.5px] text-[#A99A8A] sm:mt-16 sm:gap-4 sm:text-[9px] sm:tracking-[2px]">
             <span>BASED IN SOMALIA</span>
             <span className="h-px w-10 bg-[#C77B35]" />
             <span>WEB DEVELOPER</span>
@@ -146,7 +161,7 @@ export default function Home() {
       {/* ABOUT */}
       <section
         id="about"
-        className="grid items-center gap-12 border-t border-[#C77B35]/15 bg-[#100D0B] px-[8%] py-20 md:px-[12%] lg:grid-cols-2 lg:gap-16 lg:py-24"
+        className="grid items-center gap-10 border-t border-[#C77B35]/15 bg-[#100D0B] px-5 py-16 sm:px-8 sm:py-20 md:px-[12%] lg:grid-cols-2 lg:gap-16 lg:py-24"
       >
         <div>
           <p className="mb-5 text-xs tracking-[3px] text-[#C77B35]">
@@ -190,21 +205,21 @@ export default function Home() {
       {/* SKILLS */}
       <section
         id="skills"
-        className="border-t border-[#C77B35]/15 bg-[#17110D] px-[12%] py-28"
+        className="border-t border-[#C77B35]/15 bg-[#17110D] px-5 py-16 sm:px-8 sm:py-20 lg:px-[12%] lg:py-28"
       >
         <p className="mb-5 text-xs tracking-[3px] text-[#C77B35]">
           02 — MY EXPERTISE
         </p>
 
-        <h2 className="text-4xl sm:text-6xl">
+        <h2 className="text-3xl leading-tight sm:text-5xl lg:text-6xl">
           Technologies I work with.
         </h2>
 
-        <div className="mt-12 grid grid-cols-2 gap-4 md:grid-cols-4">
+        <div className="mt-8 grid grid-cols-2 gap-3 sm:mt-12 sm:gap-4 md:grid-cols-4">
           {skills.map((skill) => (
             <div
               key={skill}
-              className="group flex items-center gap-3 rounded-xl border border-[#C77B35]/20 bg-[#1B1510] p-6 transition duration-300 hover:-translate-y-1 hover:border-[#C77B35] hover:bg-[#261B13]"
+              className="group flex min-w-0 items-center gap-2 rounded-xl border border-[#C77B35]/20 bg-[#1B1510] p-4 transition duration-300 hover:-translate-y-1 hover:border-[#C77B35] hover:bg-[#261B13] sm:gap-3 sm:p-6"
             >
               <span className="h-2 w-2 rounded-full bg-[#C77B35] shadow-[0_0_10px_#C77B35]" />
               <span className="text-sm text-[#E4D5C4] transition group-hover:text-[#E6A15C]">
@@ -218,23 +233,23 @@ export default function Home() {
       {/* PROJECTS */}
       <section
         id="projects"
-        className="border-t border-[#C77B35]/15 bg-[#100D0B] px-[12%] py-28"
+        className="border-t border-[#C77B35]/15 bg-[#100D0B] px-5 py-16 sm:px-8 sm:py-20 lg:px-[12%] lg:py-28"
       >
         <p className="mb-5 text-xs tracking-[3px] text-[#C77B35]">
           03 — SELECTED WORK
         </p>
 
-        <h2 className="text-4xl sm:text-6xl">
+        <h2 className="text-3xl leading-tight sm:text-5xl lg:text-6xl">
           Projects & creations.
         </h2>
 
-        <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
+        <div className="mt-8 grid gap-4 sm:mt-12 sm:gap-5 md:grid-cols-2 xl:grid-cols-3">
           {projects.map((project) => (
             <article
               key={project.number}
-              className="group rounded-xl border border-[#C77B35]/20 bg-[#1B1510] p-7 transition duration-300 hover:-translate-y-1 hover:border-[#C77B35]/70 hover:bg-[#211810]"
+              className="group min-w-0 rounded-xl border border-[#C77B35]/20 bg-[#1B1510] p-5 transition duration-300 hover:-translate-y-1 hover:border-[#C77B35]/70 hover:bg-[#211810] sm:p-7"
             >
-              <div className="mb-8 flex items-center justify-between">
+              <div className="mb-6 flex flex-wrap items-center justify-between gap-2 sm:mb-8">
                 <span className="text-sm text-[#C77B35]">{project.number}</span>
                 <span className="text-[9px] tracking-[2px] text-[#A99A8A]">{project.type}</span>
               </div>
@@ -249,14 +264,14 @@ export default function Home() {
       {/* CONTACT */}
       <section
         id="contact"
-        className="grid items-center gap-14 border-t border-[#C77B35]/15 bg-[#17110D] px-[8%] py-20 md:px-[12%] lg:grid-cols-[1.2fr_0.8fr] lg:gap-16 lg:py-28"
+        className="grid items-center gap-10 border-t border-[#C77B35]/15 bg-[#17110D] px-5 py-16 sm:px-8 sm:py-20 md:px-[12%] lg:grid-cols-[1.2fr_0.8fr] lg:gap-16 lg:py-28"
       >
         <div>
           <p className="mb-5 text-xs tracking-[3px] text-[#C77B35]">
             04 — GET IN TOUCH
           </p>
 
-          <h2 className="text-5xl leading-tight sm:text-7xl">
+          <h2 className="text-4xl leading-tight sm:text-6xl lg:text-7xl">
             Have a project?
             <br />
             <span className="text-[#C77B35]">Let&apos;s build it.</span>
