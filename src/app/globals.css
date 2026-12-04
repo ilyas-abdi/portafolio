@@ -127,15 +127,15 @@ button {
 
 @media (max-width: 767px) {
   .theme-cord-sway {
-    height: 92px;
+    height: 230px;
   }
 
   .theme-cord-rope {
-    height: 68px;
+    height: 206px;
   }
 
   .theme-cord-sway [role="switch"] {
-    top: 60px;
+    top: 198px;
   }
 }
 
