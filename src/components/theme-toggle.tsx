@@ -49,7 +49,7 @@ export default function ThemeToggle() {
   }
 
   return (
-    <div className="absolute left-1/2 top-0 z-[70] h-20 w-12 -translate-x-1/2 md:left-auto md:right-[7%] md:translate-x-0" role="group" aria-label="Theme control">
+    <div className="absolute left-1/2 top-0 z-[70] h-20 w-12 -translate-x-1/2 lg:relative lg:left-auto lg:right-auto lg:top-auto lg:z-auto lg:translate-x-0" role="group" aria-label="Theme control">
       <div className="theme-cord-sway absolute left-1/2 top-0 h-[230px] w-12 -translate-x-1/2">
         <span aria-hidden="true" className="theme-cord-rope absolute left-1/2 top-0 h-[206px] w-[3px] -translate-x-1/2" />
         <button

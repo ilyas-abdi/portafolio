@@ -59,7 +59,9 @@ export default function Home() {
           ILYAS<span className="text-[#C77B35]">.</span>
         </a>
 
-        <div className="hidden items-center gap-5 text-sm text-[#B9A794] lg:gap-8 md:flex">
+        <ThemeToggle />
+
+        <div className="hidden items-center gap-5 text-sm text-[#B9A794] lg:flex lg:gap-8">
           <a href="#home" className="transition hover:text-[#E6A15C]">Home</a>
           <a href="#about" className="transition hover:text-[#E6A15C]">About</a>
           <a href="#skills" className="transition hover:text-[#E6A15C]">Skills</a>
@@ -67,9 +69,7 @@ export default function Home() {
           <a href="#contact" className="transition hover:text-[#E6A15C]">Contact</a>
         </div>
 
-        <ThemeToggle />
-
-        <details className="relative md:hidden">
+        <details className="relative lg:hidden">
           <summary className="flex h-10 w-10 cursor-pointer list-none items-center justify-center rounded-lg border border-[#C77B35]/40 text-[#E6A15C] [&::-webkit-details-marker]:hidden" aria-label="Open navigation menu">
             <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" className="h-5 w-5" stroke="currentColor" strokeWidth="2">
               <path strokeLinecap="round" d="M4 7h16M4 12h16M4 17h16" />
