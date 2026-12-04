@@ -51,7 +51,7 @@ const projects = [
 
 export default function Home() {
   return (
-    <main className="min-h-screen overflow-hidden bg-[#100D0B] text-[#F1E9DF]">
+    <main className="min-h-screen overflow-x-clip bg-[#100D0B] text-[#F1E9DF]">
 
       {/* NAVBAR */}
       <nav className="sticky top-0 z-50 flex h-20 items-center justify-between border-b border-[#C77B35]/15 bg-[#100D0B]/95 px-4 backdrop-blur-xl sm:px-[7%]">
