@@ -125,17 +125,17 @@ button {
   }
 }
 
-@media (max-width: 639px) {
+@media (max-width: 767px) {
   .theme-cord-sway {
-    height: 150px;
+    height: 92px;
   }
 
   .theme-cord-rope {
-    height: 126px;
+    height: 68px;
   }
 
   .theme-cord-sway [role="switch"] {
-    top: 118px;
+    top: 60px;
   }
 }
 
